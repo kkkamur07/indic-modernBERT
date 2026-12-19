@@ -2,7 +2,7 @@
 
 [![Model Size](https://img.shields.io/badge/model_size-188M-blue)](#model-summary)
 [![Language](https://img.shields.io/badge/language-Hindi-orange)](#hindi)
-[![License](https://img.shields.io/badge/license-Apache_2.0-lightgrey)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![Hugging Face](https://huggingface.co/datasets/huggingface/badges/raw/main/model-on-hf-md.svg)](https://huggingface.co/kkkamur07/hindi-modernbert)
 
 **Goal:** ModernBERT extension for Indic languages. Prove the recipe on Hindi first, then scale to ModernBERT architectures for more than 5 Indic languages that each have substantial (>5B token) corpora available.
@@ -405,3 +405,7 @@ Paper: [ModernBERT (arxiv:2412.13663)](https://arxiv.org/abs/2412.13663)
   year   = {2024}
 }
 ```
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).

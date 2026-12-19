@@ -3,6 +3,8 @@ name = "indic-modernbert"
 version = "0.1.0"
 description = "Extending ModernBERT to Other Indic Languages."
 readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "einops",
